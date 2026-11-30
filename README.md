@@ -2,7 +2,7 @@
 - 👀 I’m interested in ... Finding a programming position. 
 - 🌱 I’m currently learning ... Csharp
 - Im still learning but have a good general knoledge of C, C++, and Csharp(C#)
-- 💞️ I’m looking to collaborate on ... anything I'm very new 
+- 💞️ I’m looking to collaborate on ... anything! I have a few working projects and encourage forks  
 - 📫 How to reach me: ionixrevenge@gmail.com 
 
   
